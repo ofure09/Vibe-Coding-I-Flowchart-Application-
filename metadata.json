@@ -1,0 +1,6 @@
+{
+  "name": "Flowchart Maker",
+  "description": "Create, edit, save, and export clean flowcharts without the complications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
